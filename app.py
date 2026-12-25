@@ -1,3 +1,4 @@
+# main python(flask) code for the backned proccessing 
 from flask import Flask, render_template, request, redirect, url_for, jsonify, flash
 from config import Config
 from models import db, Expense
